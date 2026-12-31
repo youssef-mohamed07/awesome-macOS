@@ -295,6 +295,7 @@
 - [Fluid](http://fluidapp.com/) - Turn web applications into Mac applications.
 - [gfxCardStatus](https://gfx.io/) - Menu bar app to monitor and switch between integrated and discrete GPUs on MacBook Pro. [![Open-Source Software][OSS Icon]](https://github.com/codykrieger/gfxCardStatus) ![Freeware][Freeware Icon]
 - [Gray](https://github.com/zenangst/Gray) - Pick between the light appearance and the dark appearance on a per-app basis with the click of a button. [![Open-Source Software][OSS Icon]](https://github.com/zenangst/Gray) ![Freeware][Freeware Icon]
+- [Halo](https://www.youssefmohamed.dev/apps/halo) - Turns the MacBook notch into a control center for music, system stats, quick switches, screenshots and prayer times. [![Open-Source Software][OSS Icon]](https://github.com/youssef-mohamed07/halo) ![Freeware][Freeware Icon]
 - [Harbor](https://github.com/thsnkhn/harbor) - Download manager for direct downloads, magnet links, and `.torrent` files. [![Open-Source Software][OSS Icon]](https://github.com/thsnkhn/harbor) ![Freeware][Freeware Icon]
 - [Helium](https://github.com/JadenGeller/Helium) - A floating browser window that allows you to watch media while you work. [![Open-Source Software][OSS Icon]](https://github.com/JadenGeller/Helium) ![Freeware][Freeware Icon]
 - [Holeberry](https://github.com/pedrovieira/Holeberry) - A native macOS menu bar app to monitor and control your Pi-hole instances. [![Open-Source Software][OSS Icon]](https://github.com/pedrovieira/Holeberry) ![Freeware][Freeware Icon]
